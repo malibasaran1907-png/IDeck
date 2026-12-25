@@ -1,0 +1,10 @@
+#include "Base.xcconfig"
+
+// Independently signed IPA distribution configuration (Ad-Hoc / Development / Personal Team signing)
+// Strictly NO JIT, NO jailbreak entitlements, NO private APIs.
+PRODUCT_BUNDLE_IDENTIFIER = com.ideck.gaming.ipa
+SWIFT_COMPILATION_MODE = wholemodule
+SWIFT_OPTIMIZATION_LEVEL = -O
+VALIDATE_PRODUCT = NO
+IDECK_DISTRIBUTION_CHANNEL = INDEPENDENT_IPA
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) IDECK_INDEPENDENT_IPA

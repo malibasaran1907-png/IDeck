@@ -1,0 +1,765 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		40B50A4AA039A734695A24DF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4D507B04688E3316B9711AB3; };
+		FB2CBF0871D3FA820CE9B1AA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 6BE90D76B65FAC6008B9A3D6; };
+		B630871555756698EF1B29E1 /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 514086F246D74287C6AAC1D2; };
+		2E42254F4590A94AB3111A9A /* RootGamingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72022BB40B63FFF9E84F0E86; };
+		FC043D34FE4AA2BFF289540D /* iDeckApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D797C34029B30B8F7AECF703; };
+		E90C1000D0D0460DFA748B1D /* ControllerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 076C20D3C726F40159D835E8; };
+		41C8071E9D54C2A7744ED6B6 /* GamingFocusCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 515D13EE82968F93C320DF14; };
+		F60FA9F07471E4B3C91B4480 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6A423F1AAE9C697B177DDF0; };
+		549B364E162CB8E1040E4BF0 /* CompatibilityStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30269F0175BB9562D9986DF0; };
+		355569A1D37D205EB1C19FE7 /* ControllerProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D386852789A63A935714376; };
+		BDD0B8E177922AC3A8C6ABFF /* GamePlatform.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D440B3B26B66FE5E75C80FC; };
+		B40597BECD528EF72AA89F9F /* GameRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3C20340C28E75B1B18B00F7; };
+		BB8D12D12AF773130728F2E5 /* SaveSlotMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 680AAA2F9CC3581CBCD1B3A1; };
+		040AD4CA4B6415FBA9C2E976 /* Shaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = 7393B31D0DD9249EAAD2EEE4; };
+		7A0302E6981F11E786121AEE /* AdventureRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B55C53CDEBDC23AA732A00C; };
+		D4397F6B340EFA94AD09DAA7 /* DOSRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = B53E60DD8F1369A69608841F; };
+		24F3AD9A1A51D64F5B917D28 /* iDeckDemoGameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46F18B8285D0518CF4AE53F6; };
+		3A78D3DFE59AB6E30AF5377B /* iDeckDemoScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78F153DDC47EB1E1535B4D42; };
+		BC2A7E64BE2769A6D7AA5066 /* iDeckDemoState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 113F2684FC65867C50123EA4; };
+		77CA8EF0F4C427FD3D573D86 /* GameRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA7F0B18B01C6E9B9CE50F6A; };
+		4F0FF444DA7A5C39F6FC5A62 /* NativeRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5AD9358E75B1614D2D3EEB2; };
+		A11DFEC507E53B7CCE40947C /* RetroRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DC7D9EA5636F55EF2AF4BF1; };
+		A03D1E5148B4946C0192DFEE /* RuntimeRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31F52A203639A053AD35D1A6; };
+		9396BD0F422A461237BDED79 /* NoJITPolicy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9493D0B27F606312E9D7B112; };
+		26A7AE361BD9928EB702BBFB /* ArtworkCacheService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 899FF8E50FB5DEF3EAADB079; };
+		B49838FAE471C593EFD27CA3 /* CompatibilityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7608485745048AF6679BB0B0; };
+		C7AE8C1E8902584492650CEF /* GameImportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D80667407C52CD6F65DC1EA; };
+		1B216508A9DAC36B66E5D1E0 /* GameLibraryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A36DE868C656D1574A55A1E1; };
+		DEAB72AA19E22BC44398BE27 /* GameSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D2787957B5819A5657541502; };
+		50923457059DC14B454227BB /* InterpreterBenchmarkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ADCFF3C94A23BFB5A5BE4BC; };
+		57D86302139D1BD7C2C0FEB7 /* PerformanceService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD014B77A5202E3E78DAE309; };
+		04DCDC1064B2EEB0AE001B9A /* SaveStateService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91729C9EE1A57B2766A522FA; };
+		9E5FB97FC8E20E8776B8906C /* GamePersistenceStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43826D3A7CEBD685BAADB1BB; };
+		931D44EC4D50637B18DA179D /* SandboxStorageManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E8E267A825371F40DDC6E97; };
+		61F3E41045CB36EEFCA3FE78 /* SwiftDataGameStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11A939DF217E85321983DB5; };
+		32A3825D98D9D688F152DB66 /* CompatibilityBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D72FF437A3A075A7057E512; };
+		7ACB5CCD149A9BDDE7A3024A /* ControllerHUDHintBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8CC3F109D86E30F094C15205; };
+		9BF1FC8A1E7977E7033310CF /* CoverArtworkView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29E650D08060D10BA084516A; };
+		44E9209060F67F6736B0FBB3 /* DocumentPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B0513708FE5412EE40EDB4B; };
+		F21460935DF59382532B74F8 /* GameCoverCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3B34E1850C279FD2D3C9710; };
+		E0BCB05C18A5D7A106CA0C7D /* GameDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A44C9429E9532F043A60266; };
+		5847593A8835E9097E24F643 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C79FE5064FF532DDF2BBA20A; };
+		83735DEA31E58C0B46BA3E4C /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95AE66F177DCCB183D1FDED4; };
+		6C6D3B84EA71088D19B41387 /* GameSessionContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5E7C5683142B66622B9F0AD; };
+		6A13E1DFFF9F01BBF3223639 /* ControllerSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61017548AF580D1540F61F56; };
+		B1C6E747E78D9C09DA6B95AF /* GeneralSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E161BBD071700897D9B8606; };
+		FC06A3CF9BF6A8BCA1473A78 /* RuntimeSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 865FADA58C2C513CD8EB2A06; };
+		4B31052186F8E2E6AB9B94B8 /* AdaptiveLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ABCFBCBE412F0F5B1B081BD; };
+		2805F9D9E006F1214601FEF7 /* AmbientMetalBackgroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 883457ED6746BDA90092D64E; };
+		712341605F6F473FE23D4962 /* iDeckTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC4609CCB1A2BADA8849FF98; };
+		615273DE44AA25579616BE3C /* AdaptiveLayoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D1361F1D58C7052BC494DD4; };
+		C2C675A97E9634A549E92C71 /* CompatibilityServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64BF9A6C1F1E0ED4B99E84FE; };
+		2B0A0191389941CFEAF1E9C2 /* GameImportServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEFC1A97F4E7444660DFED10; };
+		5D2A2F254473DB0CA782FA23 /* GameLibraryServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0621243D4AF74FAC42DDD28; };
+		62E96F73DD7B8F2D768F492E /* InterpreterBenchmarkServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D53CE888AF884308D3C0E5A9; };
+		EF4ACEA7A6635E6BD7A5C1F4 /* NoJITPolicyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ACF298F16FCA261C73E7A2D; };
+		8BD4498A6F1A17AEB1978F6D /* PerformanceServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C6077FAF0B3DDFB89165837; };
+		77C93B68908ABBAC5F9BA8B0 /* RuntimeRegistryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3BE1A24B99476FCE8F527B8; };
+		B1593F7A5265353B5BC1239E /* SaveStateServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97451A96C4AFC119A8116261; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		65BCD15E6595B829548F909E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 89865F44846CB1E37EF6D223 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 45487EEEB1AF3D4402555C0D;
+			remoteInfo = iDeck;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		83DF77E513C8A7CD51D06C0E /* iDeck.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iDeck.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BCB4B33DC925802D4C943407 /* iDeckTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = iDeckTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		9E03870A8CB98A56E4BDD42F /* AppStore.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = AppStore.xcconfig; sourceTree = "<group>"; };
+		07C242B8BD8958B45E1FC0AC /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		4FF74FB265345964E014C933 /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		07FBC234AC27D6E2950081D0 /* IndependentIPA.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = IndependentIPA.xcconfig; sourceTree = "<group>"; };
+		AAA2877F6201D6FFBFCAE2C6 /* BUILD_INSTRUCTIONS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = BUILD_INSTRUCTIONS.md; sourceTree = "<group>"; };
+		B4763D69B4C8A2FEBB29D8DD /* DEVICE_TESTING_MATRIX.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = DEVICE_TESTING_MATRIX.md; sourceTree = "<group>"; };
+		6F7E94CC07E9E7E170D4F181 /* KNOWN_LIMITATIONS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = KNOWN_LIMITATIONS.md; sourceTree = "<group>"; };
+		116FE4CFC0AB662920AC8B9D /* NO_JIT_SECURITY_POLICY.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = NO_JIT_SECURITY_POLICY.md; sourceTree = "<group>"; };
+		A253D584951773A716DD7614 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		514086F246D74287C6AAC1D2 /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		72022BB40B63FFF9E84F0E86 /* RootGamingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootGamingView.swift; sourceTree = "<group>"; };
+		D797C34029B30B8F7AECF703 /* iDeckApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iDeckApp.swift; sourceTree = "<group>"; };
+		076C20D3C726F40159D835E8 /* ControllerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControllerService.swift; sourceTree = "<group>"; };
+		515D13EE82968F93C320DF14 /* GamingFocusCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamingFocusCoordinator.swift; sourceTree = "<group>"; };
+		E6A423F1AAE9C697B177DDF0 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		30269F0175BB9562D9986DF0 /* CompatibilityStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompatibilityStatus.swift; sourceTree = "<group>"; };
+		3D386852789A63A935714376 /* ControllerProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControllerProfile.swift; sourceTree = "<group>"; };
+		7D440B3B26B66FE5E75C80FC /* GamePlatform.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamePlatform.swift; sourceTree = "<group>"; };
+		D3C20340C28E75B1B18B00F7 /* GameRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRecord.swift; sourceTree = "<group>"; };
+		680AAA2F9CC3581CBCD1B3A1 /* SaveSlotMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveSlotMetadata.swift; sourceTree = "<group>"; };
+		4D507B04688E3316B9711AB3 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C5D1DDCF07C7AC1EDBD8A0E8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		6BE90D76B65FAC6008B9A3D6 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		7393B31D0DD9249EAAD2EEE4 /* Shaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Shaders.metal; sourceTree = "<group>"; };
+		1B55C53CDEBDC23AA732A00C /* AdventureRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdventureRuntime.swift; sourceTree = "<group>"; };
+		B53E60DD8F1369A69608841F /* DOSRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DOSRuntime.swift; sourceTree = "<group>"; };
+		46F18B8285D0518CF4AE53F6 /* iDeckDemoGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iDeckDemoGameView.swift; sourceTree = "<group>"; };
+		78F153DDC47EB1E1535B4D42 /* iDeckDemoScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iDeckDemoScene.swift; sourceTree = "<group>"; };
+		113F2684FC65867C50123EA4 /* iDeckDemoState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iDeckDemoState.swift; sourceTree = "<group>"; };
+		DA7F0B18B01C6E9B9CE50F6A /* GameRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRuntime.swift; sourceTree = "<group>"; };
+		F5AD9358E75B1614D2D3EEB2 /* NativeRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeRuntime.swift; sourceTree = "<group>"; };
+		2DC7D9EA5636F55EF2AF4BF1 /* RetroRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetroRuntime.swift; sourceTree = "<group>"; };
+		31F52A203639A053AD35D1A6 /* RuntimeRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuntimeRegistry.swift; sourceTree = "<group>"; };
+		9493D0B27F606312E9D7B112 /* NoJITPolicy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoJITPolicy.swift; sourceTree = "<group>"; };
+		899FF8E50FB5DEF3EAADB079 /* ArtworkCacheService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArtworkCacheService.swift; sourceTree = "<group>"; };
+		7608485745048AF6679BB0B0 /* CompatibilityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompatibilityService.swift; sourceTree = "<group>"; };
+		6D80667407C52CD6F65DC1EA /* GameImportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameImportService.swift; sourceTree = "<group>"; };
+		A36DE868C656D1574A55A1E1 /* GameLibraryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLibraryService.swift; sourceTree = "<group>"; };
+		D2787957B5819A5657541502 /* GameSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSessionManager.swift; sourceTree = "<group>"; };
+		3ADCFF3C94A23BFB5A5BE4BC /* InterpreterBenchmarkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterpreterBenchmarkService.swift; sourceTree = "<group>"; };
+		FD014B77A5202E3E78DAE309 /* PerformanceService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerformanceService.swift; sourceTree = "<group>"; };
+		91729C9EE1A57B2766A522FA /* SaveStateService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveStateService.swift; sourceTree = "<group>"; };
+		43826D3A7CEBD685BAADB1BB /* GamePersistenceStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamePersistenceStore.swift; sourceTree = "<group>"; };
+		5E8E267A825371F40DDC6E97 /* SandboxStorageManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandboxStorageManager.swift; sourceTree = "<group>"; };
+		B11A939DF217E85321983DB5 /* SwiftDataGameStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataGameStore.swift; sourceTree = "<group>"; };
+		5D1361F1D58C7052BC494DD4 /* AdaptiveLayoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveLayoutTests.swift; sourceTree = "<group>"; };
+		64BF9A6C1F1E0ED4B99E84FE /* CompatibilityServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompatibilityServiceTests.swift; sourceTree = "<group>"; };
+		BEFC1A97F4E7444660DFED10 /* GameImportServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameImportServiceTests.swift; sourceTree = "<group>"; };
+		E0621243D4AF74FAC42DDD28 /* GameLibraryServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameLibraryServiceTests.swift; sourceTree = "<group>"; };
+		D53CE888AF884308D3C0E5A9 /* InterpreterBenchmarkServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InterpreterBenchmarkServiceTests.swift; sourceTree = "<group>"; };
+		1ACF298F16FCA261C73E7A2D /* NoJITPolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoJITPolicyTests.swift; sourceTree = "<group>"; };
+		9C6077FAF0B3DDFB89165837 /* PerformanceServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerformanceServiceTests.swift; sourceTree = "<group>"; };
+		B3BE1A24B99476FCE8F527B8 /* RuntimeRegistryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuntimeRegistryTests.swift; sourceTree = "<group>"; };
+		97451A96C4AFC119A8116261 /* SaveStateServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SaveStateServiceTests.swift; sourceTree = "<group>"; };
+		3D72FF437A3A075A7057E512 /* CompatibilityBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompatibilityBadge.swift; sourceTree = "<group>"; };
+		8CC3F109D86E30F094C15205 /* ControllerHUDHintBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControllerHUDHintBar.swift; sourceTree = "<group>"; };
+		29E650D08060D10BA084516A /* CoverArtworkView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoverArtworkView.swift; sourceTree = "<group>"; };
+		7B0513708FE5412EE40EDB4B /* DocumentPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentPickerView.swift; sourceTree = "<group>"; };
+		F3B34E1850C279FD2D3C9710 /* GameCoverCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCoverCard.swift; sourceTree = "<group>"; };
+		4A44C9429E9532F043A60266 /* GameDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameDetailView.swift; sourceTree = "<group>"; };
+		C79FE5064FF532DDF2BBA20A /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		95AE66F177DCCB183D1FDED4 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		A5E7C5683142B66622B9F0AD /* GameSessionContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSessionContainerView.swift; sourceTree = "<group>"; };
+		61017548AF580D1540F61F56 /* ControllerSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControllerSettingsView.swift; sourceTree = "<group>"; };
+		1E161BBD071700897D9B8606 /* GeneralSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeneralSettingsView.swift; sourceTree = "<group>"; };
+		865FADA58C2C513CD8EB2A06 /* RuntimeSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RuntimeSettingsView.swift; sourceTree = "<group>"; };
+		4ABCFBCBE412F0F5B1B081BD /* AdaptiveLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdaptiveLayout.swift; sourceTree = "<group>"; };
+		883457ED6746BDA90092D64E /* AmbientMetalBackgroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AmbientMetalBackgroundView.swift; sourceTree = "<group>"; };
+		CC4609CCB1A2BADA8849FF98 /* iDeckTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iDeckTheme.swift; sourceTree = "<group>"; };
+		D0EA1244A138B0E2B0614996 /* project.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = project.yml; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		13D58F750C9F7A867F986420 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4EECED6B022BF4B525F7174 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		83314175FE764C0F653CD4F8 /* Configs */ = {
+			isa = PBXGroup;
+			children = (
+				9E03870A8CB98A56E4BDD42F /* AppStore.xcconfig */,
+				07C242B8BD8958B45E1FC0AC /* Base.xcconfig */,
+				4FF74FB265345964E014C933 /* Debug.xcconfig */,
+				07FBC234AC27D6E2950081D0 /* IndependentIPA.xcconfig */,
+			);
+			path = Configs;
+			sourceTree = "<group>";
+		};
+		C9740FDFA314A18420334661 /* Docs */ = {
+			isa = PBXGroup;
+			children = (
+				AAA2877F6201D6FFBFCAE2C6 /* BUILD_INSTRUCTIONS.md */,
+				B4763D69B4C8A2FEBB29D8DD /* DEVICE_TESTING_MATRIX.md */,
+				6F7E94CC07E9E7E170D4F181 /* KNOWN_LIMITATIONS.md */,
+				116FE4CFC0AB662920AC8B9D /* NO_JIT_SECURITY_POLICY.md */,
+			);
+			path = Docs;
+			sourceTree = "<group>";
+		};
+		EC90D7CBDDA38F7138F1EFD0 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				D0F71D5DDAFD4B0A53BD855C /* iDeck */,
+				83314175FE764C0F653CD4F8 /* Configs */,
+				C9740FDFA314A18420334661 /* Docs */,
+				A253D584951773A716DD7614 /* README.md */,
+				D0EA1244A138B0E2B0614996 /* project.yml */,
+				AE7805B56D1DCAFAA071416F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AE7805B56D1DCAFAA071416F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				83DF77E513C8A7CD51D06C0E /* iDeck.app */,
+				BCB4B33DC925802D4C943407 /* iDeckTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D0F71D5DDAFD4B0A53BD855C /* iDeck */ = {
+			isa = PBXGroup;
+			children = (
+				4DAB6BD8AD75004AACC843B9 /* App */,
+				514C30E93209F1FE563D3B1B /* Controllers */,
+				5A2CDB271096603404E9D49D /* Models */,
+				2A5A1CA11A489E273AB92B03 /* Resources */,
+				97C5FD1310D1D80E23AC7D0C /* Runtime */,
+				9252E3F8B620915DE610A5F3 /* Security */,
+				1E5FD0807B07A2E52B2C9C8F /* Services */,
+				EBDA417B0933557B486ADE43 /* Storage */,
+				458FD47E33896F4DAD04451A /* Tests */,
+				00899028EEEA31249AE4778B /* UI */,
+			);
+			path = iDeck;
+			sourceTree = "<group>";
+		};
+		4DAB6BD8AD75004AACC843B9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				514086F246D74287C6AAC1D2 /* AppEnvironment.swift */,
+				D797C34029B30B8F7AECF703 /* iDeckApp.swift */,
+				72022BB40B63FFF9E84F0E86 /* RootGamingView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		514C30E93209F1FE563D3B1B /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				076C20D3C726F40159D835E8 /* ControllerService.swift */,
+				515D13EE82968F93C320DF14 /* GamingFocusCoordinator.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		5A2CDB271096603404E9D49D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				E6A423F1AAE9C697B177DDF0 /* AppSettings.swift */,
+				30269F0175BB9562D9986DF0 /* CompatibilityStatus.swift */,
+				3D386852789A63A935714376 /* ControllerProfile.swift */,
+				7D440B3B26B66FE5E75C80FC /* GamePlatform.swift */,
+				D3C20340C28E75B1B18B00F7 /* GameRecord.swift */,
+				680AAA2F9CC3581CBCD1B3A1 /* SaveSlotMetadata.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2A5A1CA11A489E273AB92B03 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				4D507B04688E3316B9711AB3 /* Assets.xcassets */,
+				C5D1DDCF07C7AC1EDBD8A0E8 /* Info.plist */,
+				6BE90D76B65FAC6008B9A3D6 /* PrivacyInfo.xcprivacy */,
+				7393B31D0DD9249EAAD2EEE4 /* Shaders.metal */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		97C5FD1310D1D80E23AC7D0C /* Runtime */ = {
+			isa = PBXGroup;
+			children = (
+				FAE597A7A6DC7FBF02BB5A56 /* DemoGame */,
+				1B55C53CDEBDC23AA732A00C /* AdventureRuntime.swift */,
+				B53E60DD8F1369A69608841F /* DOSRuntime.swift */,
+				DA7F0B18B01C6E9B9CE50F6A /* GameRuntime.swift */,
+				F5AD9358E75B1614D2D3EEB2 /* NativeRuntime.swift */,
+				2DC7D9EA5636F55EF2AF4BF1 /* RetroRuntime.swift */,
+				31F52A203639A053AD35D1A6 /* RuntimeRegistry.swift */,
+			);
+			path = Runtime;
+			sourceTree = "<group>";
+		};
+		FAE597A7A6DC7FBF02BB5A56 /* DemoGame */ = {
+			isa = PBXGroup;
+			children = (
+				46F18B8285D0518CF4AE53F6 /* iDeckDemoGameView.swift */,
+				78F153DDC47EB1E1535B4D42 /* iDeckDemoScene.swift */,
+				113F2684FC65867C50123EA4 /* iDeckDemoState.swift */,
+			);
+			path = DemoGame;
+			sourceTree = "<group>";
+		};
+		9252E3F8B620915DE610A5F3 /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				9493D0B27F606312E9D7B112 /* NoJITPolicy.swift */,
+			);
+			path = Security;
+			sourceTree = "<group>";
+		};
+		1E5FD0807B07A2E52B2C9C8F /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				899FF8E50FB5DEF3EAADB079 /* ArtworkCacheService.swift */,
+				7608485745048AF6679BB0B0 /* CompatibilityService.swift */,
+				6D80667407C52CD6F65DC1EA /* GameImportService.swift */,
+				A36DE868C656D1574A55A1E1 /* GameLibraryService.swift */,
+				D2787957B5819A5657541502 /* GameSessionManager.swift */,
+				3ADCFF3C94A23BFB5A5BE4BC /* InterpreterBenchmarkService.swift */,
+				FD014B77A5202E3E78DAE309 /* PerformanceService.swift */,
+				91729C9EE1A57B2766A522FA /* SaveStateService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		EBDA417B0933557B486ADE43 /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				43826D3A7CEBD685BAADB1BB /* GamePersistenceStore.swift */,
+				5E8E267A825371F40DDC6E97 /* SandboxStorageManager.swift */,
+				B11A939DF217E85321983DB5 /* SwiftDataGameStore.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		458FD47E33896F4DAD04451A /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				5D1361F1D58C7052BC494DD4 /* AdaptiveLayoutTests.swift */,
+				64BF9A6C1F1E0ED4B99E84FE /* CompatibilityServiceTests.swift */,
+				BEFC1A97F4E7444660DFED10 /* GameImportServiceTests.swift */,
+				E0621243D4AF74FAC42DDD28 /* GameLibraryServiceTests.swift */,
+				D53CE888AF884308D3C0E5A9 /* InterpreterBenchmarkServiceTests.swift */,
+				1ACF298F16FCA261C73E7A2D /* NoJITPolicyTests.swift */,
+				9C6077FAF0B3DDFB89165837 /* PerformanceServiceTests.swift */,
+				B3BE1A24B99476FCE8F527B8 /* RuntimeRegistryTests.swift */,
+				97451A96C4AFC119A8116261 /* SaveStateServiceTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		00899028EEEA31249AE4778B /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				A4A757BC926DF8A4830192BC /* Components */,
+				7FFE230C42C0D01AABC64808 /* Details */,
+				FC9C73FCC0676904063C3D8C /* Home */,
+				1CD929290653A0548C428369 /* Library */,
+				E022513CD1E069A11FEF27CA /* Session */,
+				655634A07DA250301A502D2E /* Settings */,
+				298246DB94A6A95818ECAC37 /* Theme */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		A4A757BC926DF8A4830192BC /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				3D72FF437A3A075A7057E512 /* CompatibilityBadge.swift */,
+				8CC3F109D86E30F094C15205 /* ControllerHUDHintBar.swift */,
+				29E650D08060D10BA084516A /* CoverArtworkView.swift */,
+				7B0513708FE5412EE40EDB4B /* DocumentPickerView.swift */,
+				F3B34E1850C279FD2D3C9710 /* GameCoverCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		7FFE230C42C0D01AABC64808 /* Details */ = {
+			isa = PBXGroup;
+			children = (
+				4A44C9429E9532F043A60266 /* GameDetailView.swift */,
+			);
+			path = Details;
+			sourceTree = "<group>";
+		};
+		FC9C73FCC0676904063C3D8C /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				C79FE5064FF532DDF2BBA20A /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		1CD929290653A0548C428369 /* Library */ = {
+			isa = PBXGroup;
+			children = (
+				95AE66F177DCCB183D1FDED4 /* LibraryView.swift */,
+			);
+			path = Library;
+			sourceTree = "<group>";
+		};
+		E022513CD1E069A11FEF27CA /* Session */ = {
+			isa = PBXGroup;
+			children = (
+				A5E7C5683142B66622B9F0AD /* GameSessionContainerView.swift */,
+			);
+			path = Session;
+			sourceTree = "<group>";
+		};
+		655634A07DA250301A502D2E /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				61017548AF580D1540F61F56 /* ControllerSettingsView.swift */,
+				1E161BBD071700897D9B8606 /* GeneralSettingsView.swift */,
+				865FADA58C2C513CD8EB2A06 /* RuntimeSettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		298246DB94A6A95818ECAC37 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				4ABCFBCBE412F0F5B1B081BD /* AdaptiveLayout.swift */,
+				883457ED6746BDA90092D64E /* AmbientMetalBackgroundView.swift */,
+				CC4609CCB1A2BADA8849FF98 /* iDeckTheme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		45487EEEB1AF3D4402555C0D /* iDeck */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF26649ABF430DF0AF1FF3CD /* Build configuration list for PBXNativeTarget "iDeck" */;
+			buildPhases = (
+				6ACE7BC297BF23705D4E5F56 /* Sources */,
+				13D58F750C9F7A867F986420 /* Frameworks */,
+				EB12F685944315C425ABFF58 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iDeck;
+			productName = iDeck;
+			productReference = 83DF77E513C8A7CD51D06C0E /* iDeck.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EE01D289EDB14E594B8F17EC /* iDeckTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0592DE216BCB8F10BE9C63A2 /* Build configuration list for PBXNativeTarget "iDeckTests" */;
+			buildPhases = (
+				923019BD38FF97989F221A61 /* Sources */,
+				C4EECED6B022BF4B525F7174 /* Frameworks */,
+				E4BB408D666ACFAF1A684EC9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9883F5352DC5925DE69BB413 /* PBXTargetDependency */,
+			);
+			name = iDeckTests;
+			productName = iDeckTests;
+			productReference = BCB4B33DC925802D4C943407 /* iDeckTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		89865F44846CB1E37EF6D223 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					45487EEEB1AF3D4402555C0D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					EE01D289EDB14E594B8F17EC = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 45487EEEB1AF3D4402555C0D;
+					};
+				};
+			};
+			buildConfigurationList = 88651694C9EF2D25BD8E75A6 /* Build configuration list for PBXProject "iDeck" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = EC90D7CBDDA38F7138F1EFD0;
+			productRefGroup = AE7805B56D1DCAFAA071416F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				45487EEEB1AF3D4402555C0D /* iDeck */,
+				EE01D289EDB14E594B8F17EC /* iDeckTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EB12F685944315C425ABFF58 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				40B50A4AA039A734695A24DF /* Assets.xcassets in Resources */,
+				FB2CBF0871D3FA820CE9B1AA /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E4BB408D666ACFAF1A684EC9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6ACE7BC297BF23705D4E5F56 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				040AD4CA4B6415FBA9C2E976 /* Shaders.metal in Sources */,
+				04DCDC1064B2EEB0AE001B9A /* SaveStateService.swift in Sources */,
+				1B216508A9DAC36B66E5D1E0 /* GameLibraryService.swift in Sources */,
+				24F3AD9A1A51D64F5B917D28 /* iDeckDemoGameView.swift in Sources */,
+				26A7AE361BD9928EB702BBFB /* ArtworkCacheService.swift in Sources */,
+				2805F9D9E006F1214601FEF7 /* AmbientMetalBackgroundView.swift in Sources */,
+				2E42254F4590A94AB3111A9A /* RootGamingView.swift in Sources */,
+				32A3825D98D9D688F152DB66 /* CompatibilityBadge.swift in Sources */,
+				355569A1D37D205EB1C19FE7 /* ControllerProfile.swift in Sources */,
+				3A78D3DFE59AB6E30AF5377B /* iDeckDemoScene.swift in Sources */,
+				41C8071E9D54C2A7744ED6B6 /* GamingFocusCoordinator.swift in Sources */,
+				44E9209060F67F6736B0FBB3 /* DocumentPickerView.swift in Sources */,
+				4B31052186F8E2E6AB9B94B8 /* AdaptiveLayout.swift in Sources */,
+				4F0FF444DA7A5C39F6FC5A62 /* NativeRuntime.swift in Sources */,
+				50923457059DC14B454227BB /* InterpreterBenchmarkService.swift in Sources */,
+				549B364E162CB8E1040E4BF0 /* CompatibilityStatus.swift in Sources */,
+				57D86302139D1BD7C2C0FEB7 /* PerformanceService.swift in Sources */,
+				5847593A8835E9097E24F643 /* HomeView.swift in Sources */,
+				61F3E41045CB36EEFCA3FE78 /* SwiftDataGameStore.swift in Sources */,
+				6A13E1DFFF9F01BBF3223639 /* ControllerSettingsView.swift in Sources */,
+				6C6D3B84EA71088D19B41387 /* GameSessionContainerView.swift in Sources */,
+				712341605F6F473FE23D4962 /* iDeckTheme.swift in Sources */,
+				77CA8EF0F4C427FD3D573D86 /* GameRuntime.swift in Sources */,
+				7A0302E6981F11E786121AEE /* AdventureRuntime.swift in Sources */,
+				7ACB5CCD149A9BDDE7A3024A /* ControllerHUDHintBar.swift in Sources */,
+				83735DEA31E58C0B46BA3E4C /* LibraryView.swift in Sources */,
+				931D44EC4D50637B18DA179D /* SandboxStorageManager.swift in Sources */,
+				9396BD0F422A461237BDED79 /* NoJITPolicy.swift in Sources */,
+				9BF1FC8A1E7977E7033310CF /* CoverArtworkView.swift in Sources */,
+				9E5FB97FC8E20E8776B8906C /* GamePersistenceStore.swift in Sources */,
+				A03D1E5148B4946C0192DFEE /* RuntimeRegistry.swift in Sources */,
+				A11DFEC507E53B7CCE40947C /* RetroRuntime.swift in Sources */,
+				B1C6E747E78D9C09DA6B95AF /* GeneralSettingsView.swift in Sources */,
+				B40597BECD528EF72AA89F9F /* GameRecord.swift in Sources */,
+				B49838FAE471C593EFD27CA3 /* CompatibilityService.swift in Sources */,
+				B630871555756698EF1B29E1 /* AppEnvironment.swift in Sources */,
+				BB8D12D12AF773130728F2E5 /* SaveSlotMetadata.swift in Sources */,
+				BC2A7E64BE2769A6D7AA5066 /* iDeckDemoState.swift in Sources */,
+				BDD0B8E177922AC3A8C6ABFF /* GamePlatform.swift in Sources */,
+				C7AE8C1E8902584492650CEF /* GameImportService.swift in Sources */,
+				D4397F6B340EFA94AD09DAA7 /* DOSRuntime.swift in Sources */,
+				DEAB72AA19E22BC44398BE27 /* GameSessionManager.swift in Sources */,
+				E0BCB05C18A5D7A106CA0C7D /* GameDetailView.swift in Sources */,
+				E90C1000D0D0460DFA748B1D /* ControllerService.swift in Sources */,
+				F21460935DF59382532B74F8 /* GameCoverCard.swift in Sources */,
+				F60FA9F07471E4B3C91B4480 /* AppSettings.swift in Sources */,
+				FC043D34FE4AA2BFF289540D /* iDeckApp.swift in Sources */,
+				FC06A3CF9BF6A8BCA1473A78 /* RuntimeSettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		923019BD38FF97989F221A61 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B0A0191389941CFEAF1E9C2 /* GameImportServiceTests.swift in Sources */,
+				5D2A2F254473DB0CA782FA23 /* GameLibraryServiceTests.swift in Sources */,
+				615273DE44AA25579616BE3C /* AdaptiveLayoutTests.swift in Sources */,
+				62E96F73DD7B8F2D768F492E /* InterpreterBenchmarkServiceTests.swift in Sources */,
+				77C93B68908ABBAC5F9BA8B0 /* RuntimeRegistryTests.swift in Sources */,
+				8BD4498A6F1A17AEB1978F6D /* PerformanceServiceTests.swift in Sources */,
+				B1593F7A5265353B5BC1239E /* SaveStateServiceTests.swift in Sources */,
+				C2C675A97E9634A549E92C71 /* CompatibilityServiceTests.swift in Sources */,
+				EF4ACEA7A6635E6BD7A5C1F4 /* NoJITPolicyTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9883F5352DC5925DE69BB413 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 45487EEEB1AF3D4402555C0D /* iDeck */;
+			targetProxy = 65BCD15E6595B829548F909E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1C9FDA849B6AD8E4A706194E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4FF74FB265345964E014C933;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		623403D02B8429FBAD212CC6 /* Release-AppStore */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9E03870A8CB98A56E4BDD42F;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+			};
+			name = "Release-AppStore";
+		};
+		95D5E28B7BFBEEF88510FD2B /* Release-IPA */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 07FBC234AC27D6E2950081D0;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+			};
+			name = "Release-IPA";
+		};
+		55179AA4F211D1AE3BF13DEE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4FF74FB265345964E014C933;
+			buildSettings = {
+				INFOPLIST_FILE = iDeck/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = Debug;
+		};
+		0FEA319B6CD56CBBC6A9383A /* Release-AppStore */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9E03870A8CB98A56E4BDD42F;
+			buildSettings = {
+				INFOPLIST_FILE = iDeck/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = "Release-AppStore";
+		};
+		B4344C69D530865E5FAE6967 /* Release-IPA */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 07FBC234AC27D6E2950081D0;
+			buildSettings = {
+				INFOPLIST_FILE = iDeck/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+			};
+			name = "Release-IPA";
+		};
+		F9EF416C02B013C5EAFDE97B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ideck.gaming.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iDeck.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iDeck";
+			};
+			name = Debug;
+		};
+		AE3B00D8A3E81DC1C2C50B72 /* Release-AppStore */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ideck.gaming.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iDeck.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iDeck";
+			};
+			name = "Release-AppStore";
+		};
+		626F660A8DCEF690601FFE0C /* Release-IPA */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.ideck.gaming.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/iDeck.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/iDeck";
+			};
+			name = "Release-IPA";
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		88651694C9EF2D25BD8E75A6 /* Build configuration list for PBXProject "iDeck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C9FDA849B6AD8E4A706194E /* Debug */,
+				623403D02B8429FBAD212CC6 /* Release-AppStore */,
+				95D5E28B7BFBEEF88510FD2B /* Release-IPA */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CF26649ABF430DF0AF1FF3CD /* Build configuration list for PBXNativeTarget "iDeck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				55179AA4F211D1AE3BF13DEE /* Debug */,
+				0FEA319B6CD56CBBC6A9383A /* Release-AppStore */,
+				B4344C69D530865E5FAE6967 /* Release-IPA */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		0592DE216BCB8F10BE9C63A2 /* Build configuration list for PBXNativeTarget "iDeckTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F9EF416C02B013C5EAFDE97B /* Debug */,
+				AE3B00D8A3E81DC1C2C50B72 /* Release-AppStore */,
+				626F660A8DCEF690601FFE0C /* Release-IPA */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 89865F44846CB1E37EF6D223 /* Project object */;
+}

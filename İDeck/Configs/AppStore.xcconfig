@@ -1,0 +1,9 @@
+#include "Base.xcconfig"
+
+// App Store distribution configuration
+PRODUCT_BUNDLE_IDENTIFIER = com.ideck.gaming.appstore
+SWIFT_COMPILATION_MODE = wholemodule
+SWIFT_OPTIMIZATION_LEVEL = -O
+VALIDATE_PRODUCT = YES
+IDECK_DISTRIBUTION_CHANNEL = APP_STORE
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) IDECK_APPSTORE
